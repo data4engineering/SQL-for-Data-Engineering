@@ -1,6 +1,6 @@
 
 JOINS:
---------
+------
 In order to connect two tables, we need a common column key (e.g; order_id)
 
 JOINS – types:
