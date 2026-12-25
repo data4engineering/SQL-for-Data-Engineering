@@ -1,5 +1,5 @@
 DML – DATA MANIPULATION LANGUAGE (INSERT, UPDATE, DELETE)
-----------------------------------------------------------
+---------------------------------------------------------
 INSERT:
 ---------
     INSERT INTO <table_name> (col1, col2, col3,..)
