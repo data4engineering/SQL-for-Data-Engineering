@@ -1,5 +1,5 @@
 DQL – Data Query Language - Select:
--------------------------------------
+-----------------------------------
 -> Retrieve all records from a table:
     SELECT *
     FROM 
