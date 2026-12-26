@@ -1,5 +1,5 @@
 Date & Time Functions:
------------------------
+----------------------
      1. GETDATE | Date Values
      2. Date Part Extractions (DATETRUNC, DATENAME, DATEPART, YEAR, MONTH, DAY)
      3. DATETRUNC
