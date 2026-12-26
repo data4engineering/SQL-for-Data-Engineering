@@ -1,5 +1,5 @@
 DQL – Data Query Language - Select:
-------------------------------------
+-------------------------------------
 -> Retrieve all records from a table:
     SELECT *
     FROM 
@@ -58,7 +58,7 @@ TOP: limit your data – limit the number of rows returned – it works based on
 SELECT TOP 3 * FROM school;
 
 Coding order:
----------------------
+--------------
     SELECT DISTINCT TOP 3
     Col1, 
     SUM(col2)
