@@ -1,5 +1,5 @@
  SQL Window Functions
----------------------------------------------------------------------------------
+-----------------------
    SQL window functions enable advanced calculations across sets of rows
    related to the current row without resorting to complex subqueries or joins.
    This script demonstrates the fundamentals and key clauses of window functions,
@@ -14,7 +14,7 @@
      5. FRAME CLAUSE
      6. RULES
      7. WINDOW FUNCTIONS WITH GROUP BY
-=================================================================================
+========================================
 
 1. BASICS
 ============
