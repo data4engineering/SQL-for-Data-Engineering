@@ -48,7 +48,7 @@ GROUP BY DATETRUNC(month, OrderDate);
 GO
 
 2. USE CASE | HIDE COMPLEXITY
-===================================
+===============================
 TASK 2:
    Create a view that combines details from Orders, Products, Customers, and Employees.
    This view abstracts the complexity of multiple table joins.
