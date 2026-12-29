@@ -1,5 +1,5 @@
 SQL Subquery Functions
---------------------------
+------------------------
    This script demonstrates various subquery techniques in SQL.
    It covers result types, subqueries in the FROM clause, in SELECT, in JOIN clauses,
    with comparison operators, IN, ANY, correlated subqueries, and EXISTS.
@@ -16,7 +16,7 @@ SQL Subquery Functions
      9. EXISTS OPERATOR
 
 1. RESULT TYPES
-=====================
+=================
 
 SELECT
     AVG(Sales)
@@ -34,7 +34,7 @@ SELECT
 FROM Sales.Orders;
 
 2. FROM CLAUSE
-====================
+================
 TASK 1: Find the products that have a price higher than the average price of all products.
 -- Main Query
 SELECT
@@ -65,7 +65,7 @@ FROM (
 ) AS t;
 
 3. SELECT CLAUSE
-====================
+=================
 TASK 3: Show the product IDs, product names, prices, and the total number of orders.
 -- Main Query
 SELECT
@@ -76,7 +76,7 @@ SELECT
 FROM Sales.Products;
 
 4. JOIN CLAUSE
-==================
+===============
 TASK 4: Show customer details along with their total sales.
 
 -- Main Query
@@ -111,7 +111,7 @@ LEFT JOIN (
     ON c.CustomerID = o.CustomerID;
 
 5. COMPARISON OPERATORS
-===========================
+=========================
 TASK 6: Find the products that have a price higher than the average price of all products.
 -- Main Query
 SELECT
@@ -122,7 +122,7 @@ FROM Sales.Products
 WHERE Price > (SELECT AVG(Price) FROM Sales.Products); -- Subquery
 
 6. IN OPERATOR
-=====================
+================
 TASK 7: Show the details of orders made by customers in Germany.
 -- Main Query
 SELECT
@@ -150,7 +150,7 @@ WHERE CustomerID NOT IN (
 );
 
 7. ANY OPERATOR
-=====================
+================
 TASK 9: Find female employees whose salaries are greater than the salaries of any male employees.
 
 SELECT
@@ -166,7 +166,7 @@ WHERE Gender = 'F'
   );
 
 8. CORRELATED SUBQUERY
-==========================
+=======================
 TASK 10: Show all customer details and the total orders for each customer using a correlated subquery.
 
 SELECT
@@ -177,7 +177,7 @@ SELECT
 FROM Sales.Customers AS c;
 
 9. EXISTS OPERATOR
-=======================
+====================
 TASK 11: Show the details of orders made by customers in Germany.
 
 SELECT
