@@ -1,5 +1,5 @@
 SQL Window Value Functions
--------------------------------
+----------------------------
    These functions let you reference and compare values from other rows
    in a result set without complex joins or subqueries, enabling advanced
    analysis on ordered data.
@@ -10,7 +10,7 @@ SQL Window Value Functions
 
 
 1. LEAD, LAG
-=================
+=============
 TASK 1:
    Analyze the Month-over-Month Performance by Finding the Percentage Change in Sales
    Between the Current and Previous Months
@@ -56,7 +56,7 @@ FROM (
 GROUP BY CustomerID;
 
 2. FIRST_VALUE, LAST_VALUE
-================================
+===========================
 TASK 3:
    Find the Lowest and Highest Sales for Each Product,
    and determine the difference between the current Sales and the lowest Sales for each Product.
