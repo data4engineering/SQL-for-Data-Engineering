@@ -1,5 +1,5 @@
 SQL Window Aggregate Functions
-----------------------------------
+-------------------------------
    These functions allow you to perform aggregate calculations over a set
    of rows without the need for complex subqueries. They enable you to compute
    counts, sums, averages, minimums, and maximums while still retaining access
@@ -11,7 +11,7 @@ SQL Window Aggregate Functions
      3. AVG
      4. MAX / MIN
      5. USE CASE | ROLLING SUM & AVERAGE
-=================================================================================
+=========================================
 
 1. COUNT
 =============
@@ -52,7 +52,7 @@ WHERE CheckDuplicates > 1
 
 
 2. SUM
-============
+========
 TASK 4:
    - Find the Total Sales Across All Orders
    - Find the Total Sales for Each Product
@@ -88,7 +88,7 @@ SELECT
 FROM Sales.Orders
 
 3. AVG
-=============
+=======
 TASK 6:
    - Find the Average Sales Across All Orders
    - Find the Average Sales for Each Product
@@ -128,7 +128,7 @@ FROM (
 WHERE Sales > Avg_Sales
 
 4. MAX / MIN
-===================
+=============
 TASK 9: Find the Highest and Lowest Sales across all orders
 
 SELECT
@@ -171,7 +171,7 @@ SELECT
 FROM Sales.Orders
 
 5. USE CASE | ROLLING SUM & AVERAGE
-=======================================
+====================================
 TASK 13: Calculate the moving average of Sales for each Product over time
 
 SELECT
