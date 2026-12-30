@@ -2,7 +2,7 @@ DDL – Data Definition Language - (CREATE, ALTER, DELETE):
 --------------------------------------------------------
 
 CREATE: to create new database objects
---------------------------------------
+---------------------------------------
     CREATE TABLE <table_name> (
     Col1 <data_type> <constraint>,
     Col2 <data_type> <constraint>,
