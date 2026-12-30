@@ -1,5 +1,5 @@
  SQL Aggregate Functions
----------------------------------------------------------------------------------
+--------------------------
    This document provides an overview of SQL aggregate functions, which allow
    performing calculations on multiple rows of data to generate summary results.
 
@@ -13,7 +13,7 @@
      2. GROUPED AGGREGATIONS | GROUP BY
 
       1. BASIC AGGREGATE FUNCTIONS
-==========================================
+===================================
 -- Find the total number of customers
 SELECT COUNT(*) AS total_customers
 FROM customers
@@ -35,7 +35,7 @@ SELECT MIN(score) AS min_score
 FROM customers
 
 2. GROUPED AGGREGATIONS | GROUP BY
-==================================================
+====================================
 -- Find the number of orders, total sales, average sales,
 -- highest sales, and lowest sales per customer
 SELECT
