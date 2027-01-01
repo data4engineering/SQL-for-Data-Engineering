@@ -10,7 +10,7 @@ SQL Common Table Expressions (CTEs)
      3. RECURSIVE CTE | BUILD HIERARCHY
 
 1. NON-RECURSIVE CTE
-======================
+=====================
 -- Step 1: Find the total Sales Per Customer (Standalone CTE)
 WITH CTE_Total_Sales AS
 (
@@ -71,7 +71,7 @@ LEFT JOIN CTE_Customer_Segments AS ccs
     ON ccs.CustomerID = c.CustomerID;
 
 2. RECURSIVE CTE | GENERATE SEQUENCE
-======================================
+=====================================
 TASK 2: Generate a sequence of numbers from 1 to 20.
 
 WITH Series AS (
@@ -104,7 +104,7 @@ FROM Series
 OPTION (MAXRECURSION 5000);
 
 3. RECURSIVE CTE | BUILD HIERARCHY
-====================================
+===================================
 TASK 4:
    Build the employee hierarchy by displaying each employee's level within the organization.
    - Anchor Query: Select employees with no manager.
