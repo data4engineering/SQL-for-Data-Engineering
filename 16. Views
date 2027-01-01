@@ -10,7 +10,7 @@ SQL Views
      3. USE CASE | DATA SECURITY
 
 1. CREATE, DROP, MODIFY VIEW
-===============================
+=============================
 TASK 1:
    Create a view that summarizes monthly sales by aggregating:
      - OrderMonth (truncated to month)
