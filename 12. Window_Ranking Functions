@@ -1,5 +1,5 @@
 SQL Window Ranking Functions
-------------------------------
+----------------------------
    These functions allow you to rank and order rows within a result set
    without the need for complex joins or subqueries. They enable you to assign
    unique or non-unique rankings, group rows into buckets, and analyze data
@@ -12,7 +12,7 @@ SQL Window Ranking Functions
 
 
 1. ROW_NUMBER, RANK, DENSE_RANK
-=================================
+===============================
 TASK 1: Rank Orders Based on Sales from Highest to Lowest
 
 SELECT
@@ -111,7 +111,7 @@ SELECT
 FROM Sales.Orders;
 
 3. CUME_DIST
-==============
+============
 TASK 9: Find Products that Fall Within the Highest 40% of the Prices
 
 SELECT
