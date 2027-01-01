@@ -52,7 +52,7 @@ WHERE CheckDuplicates > 1
 
 
 2. SUM
-========
+=======
 TASK 4:
    - Find the Total Sales Across All Orders
    - Find the Total Sales for Each Product
