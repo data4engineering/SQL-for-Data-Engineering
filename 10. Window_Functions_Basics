@@ -1,5 +1,5 @@
  SQL Window Functions
------------------------
+----------------------
    SQL window functions enable advanced calculations across sets of rows
    related to the current row without resorting to complex subqueries or joins.
    This script demonstrates the fundamentals and key clauses of window functions,
@@ -14,10 +14,10 @@
      5. FRAME CLAUSE
      6. RULES
      7. WINDOW FUNCTIONS WITH GROUP BY
-========================================
+=======================================
 
 1. BASICS
-============
+==========
 
 TASK 1: Calculate the Total Sales Across All Orders
 SELECT
@@ -32,7 +32,7 @@ FROM Sales.Orders
 GROUP BY ProductID;
 
 2. OVER CLAUSE
-=================
+===============
 TASK 3: Find the total sales across all orders, additionally providing details such as OrderID and OrderDate
 SELECT
     OrderID,
@@ -43,7 +43,7 @@ SELECT
 FROM Sales.Orders;
 
 3. PARTITION CLAUSE
-=======================
+===================
 TASK 4: Find the total sales across all orders and for each product, additionally providing details such as OrderID and OrderDate
 SELECT
     OrderID,
@@ -71,7 +71,7 @@ SELECT
 FROM Sales.Orders;
 
 4. ORDER CLAUSE
-===================
+===============
 TASK 6: Rank each order by Sales from highest to lowest 
 SELECT
     OrderID,
@@ -81,7 +81,7 @@ SELECT
 FROM Sales.Orders;
 
 5. FRAME CLAUSE
-====================
+===============
 TASK 7: Calculate Total Sales by Order Status for current and next two orders
 
 SELECT
@@ -157,7 +157,7 @@ SELECT
 FROM Sales.Orders;
 
 6. RULES
-============
+=========
 RULE 1: Window functions can only be used in SELECT or ORDER BY clauses
 
 SELECT
